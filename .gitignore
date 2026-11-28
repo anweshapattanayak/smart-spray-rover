@@ -1,0 +1,17 @@
+# datasets and photos (too large, and not code)
+PlantVillage/
+own_photos/
+ei_data/
+*.jpg
+*.jpeg
+*.png
+
+# libraries and builds
+*.zip
+build/
+__pycache__/
+.vscode/
+
+# never commit real passwords or tokens
+secrets.h
+*.secret
